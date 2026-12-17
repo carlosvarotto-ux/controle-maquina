@@ -1,4 +1,4 @@
-CONTROLE DE MÁQUINAS — VERSÃO 1.1
+CONTROLE DE MÁQUINAS — VERSÃO 1.2
 
 PUBLICAÇÃO NO GITHUB PAGES
 1. Crie um repositório público chamado controle-maquinas.
@@ -13,6 +13,9 @@ Os formulários de acerto e reposição preenchem automaticamente a data/hora lo
 
 DADOS E BACKUP
 Os registros são armazenados localmente no navegador (IndexedDB). Exporte backups JSON regularmente. A hospedagem não recebe os dados dos registros. O armazenamento local pode ser apagado pelo iOS ou pelo usuário; mantenha cópias externas.
+
+CORREÇÃO DE CÁLCULO E CONTAGEM
+A leitura do total em espécie foi corrigida para considerar os campos numéricos de quantidade (e não os botões de mais/menos). O cache do Service Worker também foi atualizado para forçar o carregamento dos arquivos corrigidos.
 
 EXCLUSÕES E CONTAGEM
 Na lista de máquinas, a lixeira exclui a máquina após confirmação; os acertos e reposições vinculados também são excluídos. No histórico, cada registro pode ser excluído individualmente após confirmação. A contagem de dinheiro aparece em linhas, com botões de menos/mais e campo numérico editável.
